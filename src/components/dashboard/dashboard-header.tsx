@@ -1,13 +1,12 @@
 import { authOptions } from "@/lib/auth";
 import { getServerSession } from "next-auth";
 import Image from "next/image";
-import { SidebarTrigger } from "../ui/sidebar";
+import DashboardHeaderLayout from "../layout/dashboard-header-layout";
 
 export default async function DashboardHeader() {
   const session = await getServerSession(authOptions);
   return (
-    <header className="flex h-16 items-center justify-between border-b border-border p-6">
-      <SidebarTrigger className="md:hidden" />
+    <DashboardHeaderLayout>
       <div>
         <h1 className="text-lg font-semibold">
           Welcome back, {session?.user?.name}!
@@ -26,6 +25,6 @@ export default async function DashboardHeader() {
           className="rounded-full object-cover"
         />
       </div>
-    </header>
+    </DashboardHeaderLayout>
   );
 }

@@ -2,11 +2,10 @@ import DashboardCTA from "@/components/dashboard/dashboard-cta";
 import DashboardHeader from "@/components/dashboard/dashboard-header";
 import RecentInterviews from "@/components/dashboard/recent-interviews";
 import StatsCard from "@/components/dashboard/stats-card";
-import DashboardFooter from "@/components/layout/dashboard-footer";
 import { stats } from "@/data/dashboard";
 import { recentInterviews } from "@/data/interviews";
 
-export default async function DashBoardPage() {  
+export default async function DashBoardPage() {
   return (
     <>
       <DashboardHeader />
@@ -27,7 +26,6 @@ export default async function DashBoardPage() {
           <DashboardCTA />
         </div>
       </main>
-      <DashboardFooter />
     </>
   );
 }
