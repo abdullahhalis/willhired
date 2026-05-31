@@ -3,11 +3,11 @@ import { Card, CardContent } from "@/components/ui/card";
 import { Label } from "@/components/ui/label";
 
 import {
- Select,
- SelectContent,
- SelectItem,
- SelectTrigger,
- SelectValue,
+  Select,
+  SelectContent,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
 } from "@/components/ui/select";
 
 import { Button } from "@/components/ui/button";
@@ -15,6 +15,7 @@ import { Button } from "@/components/ui/button";
 import DashboardHeaderLayout from "@/components/layout/dashboard-header-layout";
 import { Textarea } from "@/components/ui/textarea";
 import { ArrowRight } from "lucide-react";
+import Link from "next/link";
 
 const experienceLevels = [
   {
@@ -127,9 +128,11 @@ export default function PracticePage() {
               </Select>
             </div>
 
-            <Button size="lg" className="w-full gap-2">
-              Start Interview
-              <ArrowRight className="size-4" />
+            <Button asChild size="lg" className="w-full gap-2">
+              <Link href="/dashboard/practice/session/demo-session">
+                Start Interview
+                <ArrowRight className="size-4" />
+              </Link>
             </Button>
           </CardContent>
         </Card>
